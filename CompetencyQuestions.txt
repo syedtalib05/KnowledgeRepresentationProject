@@ -1,0 +1,9 @@
+CQ1: Which rooms belong to MyHome?
+
+CQ2: Which devices are located in LivingRoom?
+
+CQ3: Which devices are controlled by User1?
+
+CQ4: Which rooms qualify as SmartRoom?
+
+CQ5: Which sensors trigger events?
